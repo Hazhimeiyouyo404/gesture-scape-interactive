@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f2efe5">
+  <title>手势风景 · Gesture Scape</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="app">
+    <canvas id="stage" width="1280" height="720" aria-label="手势风景互动画面"></canvas>
+    <div class="topbar">
+      <div class="brand"><span class="brand-mark">◌</span><span>手势风景</span></div>
+      <div id="status" class="status" role="status" aria-live="polite">准备就绪</div>
+      <button id="soundButton" class="icon-button" type="button" aria-label="切换声音" title="切换声音">♪</button>
+    </div>
+    <div class="camera-wrap" id="cameraWrap" hidden>
+      <video id="camera" autoplay muted playsinline></video>
+      <span>摄像头 · 本机处理</span>
+    </div>
+    <div class="hint" id="hint">食指引导树叶与人群 · 张掌握拳打散云 · 张掌挥手惊飞鸟群</div>
+    <div class="intro" id="intro">
+      <div class="intro-card">
+        <div class="eyebrow">INTERACTIVE SKETCH</div>
+        <h1>用手势唤醒<br>纸上的风景</h1>
+        <p>伸出食指，让树叶聚拢、引导人群。张开手掌再握拳，打散云朵；向鸟群挥手，让它们飞离画面。</p>
+        <button id="startButton" class="start-button" type="button">开启摄像头并进入</button>
+        <button id="demoButton" class="demo-button" type="button">先用鼠标体验</button>
+        <small>摄像头画面仅在你的浏览器中用于手势识别。首次进入需允许摄像头和声音。</small>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
